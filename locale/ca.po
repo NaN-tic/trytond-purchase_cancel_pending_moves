@@ -13,3 +13,7 @@ msgstr "Moviments pendents"
 msgctxt "model:ir.model.button,string:purchase_purchase_cancel_pending_moves"
 msgid "Cancel Pending Moves"
 msgstr "Cancel·la els moviments pendents"
+
+msgctxt "view:purchase.purchase:"
+msgid "Pending Moves"
+msgstr "Moviments pendents"
